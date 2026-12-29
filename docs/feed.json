@@ -1,0 +1,15 @@
+[
+  {
+    "productId": "fone",
+    "amount": 245,
+    "regular": 340,
+    "store": "Loja de demonstração",
+    "status": "available",
+    "date": "2025-05-01",
+    "note": "Preço fictício, à vista.",
+    "isPromo": true,
+    "coupon": "DEMO-MAIO",
+    "current": true,
+    "comparable": true
+  }
+]
