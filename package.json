@@ -1,0 +1,48 @@
+{
+  "name": "radar-de-compras",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "wrangler dev --config dist/server/wrangler.json --local --ip 127.0.0.1 --inspector-port 0",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run build",
+    "monitor": "node --env-file-if-exists=.env scripts/monitor.mjs",
+    "db:local": "wrangler d1 migrations apply DB --local"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4",
+    "lucide-react": "1.31.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-is": "19.3.1",
+    "recharts": "3.11.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.72.4",
+    "@cloudflare/workers-types": "^4.20260515.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "@vitejs/plugin-rsc": "0.5.41",
+    "react-server-dom-webpack": "19.3.1",
+    "typescript": "5.9.3",
+    "vinext": "1.4.9",
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "satori": {
+      "fflate": "0.8.4"
+    }
+  }
+}
