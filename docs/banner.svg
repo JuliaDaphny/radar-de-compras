@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-label="Radar de Compras. Série demonstrativa do Fone Névoa">
+<defs><linearGradient id="bg"><stop stop-color="#201b4e"/><stop offset="1" stop-color="#5141b7"/></linearGradient></defs>
+<rect width="1200" height="272" rx="22" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" fill="white">
+<text x="58" y="66" fill="#cecaff" letter-spacing="3" font-size="17" font-weight="bold">ANÁLISE DE PREÇOS  /  BRL + USD</text>
+<text x="55" y="147" font-size="62" font-weight="bold" letter-spacing="-2">Radar de Compras</text>
+<text x="58" y="202" font-size="26" fill="#e1deff">Smart Price Monitoring Dashboard</text>
+<rect x="716" y="33" width="440" height="206" rx="16" fill="#fff" opacity=".11"/>
+<text x="740" y="69" font-size="18">Fone Névoa  ·  Série demonstrativa</text>
+<path stroke="#99ead1" stroke-width="2" stroke-dasharray="6 5" d="M742 186H1132"/>
+<path d="M742 108L778 117L814 97L850 131L886 114L922 127L958 105L994 118L1030 122L1066 197" fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<circle cx="1066" cy="197" r="7" fill="#86ffd2"/>
+<text x="1080" y="218" font-weight="bold" font-size="17">R$ 249</text><text x="742" y="216" fill="#aafde1" font-size="17">Meta de R$ 260</text></g></svg>
